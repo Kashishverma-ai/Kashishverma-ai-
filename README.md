@@ -26,6 +26,7 @@ I am a B.Tech student specializing in Artificial Intelligence and Machine Learni
 - Qualification: Polytechnic Diploma
 - Branch: Electronics & Telecommunication
 - Completion Year: 2024
+- ![Polytechnic Diploma Certificate](Polytechnic-Diploma-Certificate.webp)
 
 ### BSNL Vocational Training
 - Organization: Bharat Sanchar Nigam Limited (BSNL)
