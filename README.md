@@ -21,6 +21,18 @@ I am a B.Tech student specializing in Artificial Intelligence and Machine Learni
 - Branch: Artificial Intelligence & Machine Learning
 - Status: Currently Pursuing
 
+## Career Goal
+
+To build a successful career in the technology field, continuously improve my technical skills, learn new technologies, solve real-world problems, and contribute to innovative projects. I aim to work with a reputed organization and grow professionally.
+
+## 📚 Currently Learning
+
+- Python Programming
+- Data Structures & Algorithms (DSA)
+- Machine Learning & Deep Learning
+- Software Development
+- Git and GitHub
+
 ## 📡 Polytechnic Diploma – Electronics & Telecommunication
 
 - Qualification: Polytechnic Diploma
@@ -34,6 +46,15 @@ I am a B.Tech student specializing in Artificial Intelligence and Machine Learni
 - Certificate: Vocational Training Certificate
 
 ![BSNL Vocational Training Certificate](BSNL-Vocational-Training.webp)
+
+## Certifications
+
+### NPTEL – Internet of Things (IoT)
+
+- Course: Internet of Things (IoT)
+- Platform: NPTEL
+- Completed during B.Tech (AI-ML)
+
 
 ## 🛠️ Technical Skills
 
@@ -60,18 +81,3 @@ I am a B.Tech student specializing in Artificial Intelligence and Machine Learni
 - Developing an AI-based resume screening application.
 - Working on extracting resume text and matching candidate skills with job descriptions.
 
-## 📚 Currently Learning
-
-- Python Programming
-- Data Structures & Algorithms (DSA)
-- Machine Learning & Deep Learning
-- Software Development
-- Git and GitHub
-
-## 🌟 Career Goal
-
-To become a skilled Software Engineer, continuously learn new technologies, and build useful real-world applications.
-
----
-
-⭐ Thanks for visiting my GitHub profile!
