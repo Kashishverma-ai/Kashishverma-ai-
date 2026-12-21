@@ -27,11 +27,12 @@ I am a B.Tech student specializing in Artificial Intelligence and Machine Learni
 - Branch: Electronics & Telecommunication
 - Completion Year: 2024
 
-### 📜 BSNL Vocational Training
-
+### BSNL Vocational Training
 - Organization: Bharat Sanchar Nigam Limited (BSNL)
 - Training Topic: Telecommunication
 - Certificate: Vocational Training Certificate
+
+![BSNL Vocational Training Certificate](BSNL-Vocational-Training.webp)
 
 ## 🛠️ Technical Skills
 
