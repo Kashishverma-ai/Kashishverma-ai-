@@ -15,16 +15,23 @@ I am a B.Tech student specializing in Artificial Intelligence and Machine Learni
 - 🚀 Building projects to improve my technical and problem-solving skills.
 - 🎯 My goal is to become a Software Engineer and contribute to meaningful projects.
 
-## 🎓 Education
+## 🤖 B.Tech – Artificial Intelligence & Machine Learning
 
-- **B.Tech** — Artificial Intelligence & Machine Learning (Currently Pursuing)
-- **Polytechnic Diploma** — Electronics & Telecommunication (Completed in 2024)
+- Degree: B.Tech
+- Branch: Artificial Intelligence & Machine Learning
+- Status: Currently Pursuing
 
-## 📜 Training & Certification
+## 📡 Polytechnic Diploma – Electronics & Telecommunication
 
-- **Organization:** BSNL (Bharat Sanchar Nigam Limited)
-- **Training:** Vocational Training in Telecommunication
-- **Certification:** BSNL Vocational Training Certificate
+- Qualification: Polytechnic Diploma
+- Branch: Electronics & Telecommunication
+- Completion Year: 2024
+
+### 📜 BSNL Vocational Training
+
+- Organization: Bharat Sanchar Nigam Limited (BSNL)
+- Training Topic: Telecommunication
+- Certificate: Vocational Training Certificate
 
 ## 🛠️ Technical Skills
 
