@@ -26,12 +26,9 @@ I am a B.Tech student specializing in Artificial Intelligence and Machine Learni
 To build a successful career in the technology field, continuously improve my technical skills, learn new technologies, solve real-world problems, and contribute to innovative projects. I aim to work with a reputed organization and grow professionally.
 
 ## 📚 Currently Learning
-
-- Python Programming
-- Data Structures & Algorithms (DSA)
-- Machine Learning & Deep Learning
-- Software Development
-- Git and GitHub
+- C++ Programming
+- Data Structures and Algorithms (DSA) using C++
+- Problem Solving
 
 ## 📡 Polytechnic Diploma – Electronics & Telecommunication
 
@@ -56,12 +53,11 @@ To build a successful career in the technology field, continuously improve my te
 - Completed during B.Tech (AI-ML)
 [View NPTEL Certificate (PDF)](NPTEL-IoT-Certificate.pdf)
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-- **Programming Languages:** Python, C++
-- **AI & Machine Learning:** Artificial Intelligence, Machine Learning, Deep Learning
-- **Tools & Platforms:** Git, GitHub, VS Code, Google Colab
-- **Electronics:** Arduino Uno, Electronics & Telecommunication Fundamentals
+- Programming Language: Python (Basic)
+- AI & ML: Artificial Intelligence, Machine Learning
+- Tools: GitHub, VS Code
 
 ## 🚀 Projects
 
@@ -81,3 +77,6 @@ To build a successful career in the technology field, continuously improve my te
 - Developing an AI-based resume screening application.
 - Working on extracting resume text and matching candidate skills with job descriptions.
 
+## Contact
+
+- Email: kv179832@gmail.com
