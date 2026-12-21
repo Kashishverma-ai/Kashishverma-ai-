@@ -54,7 +54,7 @@ To build a successful career in the technology field, continuously improve my te
 - Course: Internet of Things (IoT)
 - Platform: NPTEL
 - Completed during B.Tech (AI-ML)
-
+[View NPTEL Certificate (PDF)](NPTEL-IoT-Certificate.pdf)
 
 ## 🛠️ Technical Skills
 
